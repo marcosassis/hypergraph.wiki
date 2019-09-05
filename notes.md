@@ -1,0 +1,1 @@
+bluetooth module = HC-05
