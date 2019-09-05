@@ -6,6 +6,10 @@
 ## `refs`
 
 [Technoptimistic](remute.bandcamp.com/album/technoptimistic) by Remute [Sega Mega Drive / Genesis Cartridge]
+> This techno album was made on a Sega Genesis, and you can buy it in cartridge form - [The Verge](https://www.theverge.com/2019/1/31/18205591/dj-remute-techno-album-sega-genesis-cartridge)
+>
+> Interview: Techno DJ Remute Talks Putting Out Music On Floppy Disks - [Magnetic Magazine](https://www.magneticmag.com/2017/12/interview-techno-dj-remute-putting-out-music-floppy-disks)
+
 
 [Bowser](alphapup.bandcamp.com/album/bowser) by Jonwayne
 
