@@ -9,6 +9,9 @@
 
 [Bowser](alphapup.bandcamp.com/album/bowser) by Jonwayne
 
+[Oscilloscope Music](oscilloscopemusic.com)
+> Drawing with Sound (Oscilloscope Music) - Smarter Every Day 224 - [YouTube](https://www.youtube.com/watch?v=4gibcRfp4zA)
+
 
 
 #### `videogame database`
